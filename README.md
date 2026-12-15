@@ -1,3 +1,18 @@
+# Flipper Security Research Archive
+
+## Alcance y gobernanza / Scope and governance
+
+Repositorio de investigación de seguridad. Uso limitado a entornos propios o expresamente autorizados. No utilizar contra terceros sin permiso.
+
+Material histórico de investigación. Antes de redistribuir, revisar derechos de terceros y retirar datos sensibles.
+
+- No incluir secretos, información de clientes ni datos personales.
+- Conservar atribución, licencias y procedencia de los materiales.
+- Reportar problemas de seguridad de forma privada al mantenedor; no adjuntar datos sensibles en issues públicos.
+- No se ha certificado ni validado la seguridad operativa de este proyecto en esta revisión.
+
+## Documentación original / Original documentation
+
 # 🎯 AUSTRALIS Red Team Arsenal
 ## Professional Offensive Security & Digital Forensics Training Suite
 
