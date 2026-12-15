@@ -169,3 +169,16 @@ Contributions welcome! Please:
 ---
 
 **Built for the AUSTRALIS Forensic Team** 🦘🔒
+
+## Research stewardship / Gestión de la investigación
+
+Conservar inventario de recursos y atribuciones de terceros. Revisar si cada recurso debe permanecer público antes de una futura distribución.
+
+| Review area | Required evidence |
+| --- | --- |
+| Authorization | Written scope and permitted disclosure, retained privately |
+| Provenance | Source, license and redistribution rights |
+| Privacy | Review of sensitive data and restricted artifacts |
+| Publication | Maintainer approval and disclosure review |
+
+Status: governance review only. This section does not document new operational functionality or imply successful security testing. Do not include sensitive evidence in public issues.
