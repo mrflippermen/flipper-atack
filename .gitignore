@@ -7,3 +7,33 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Python y verificaciones locales
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+
+# Archivos temporales de Office y LibreOffice
+~$*
+.~lock.*#
+
+# Configuración y claves locales
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Exportaciones, capturas y resultados locales del laboratorio
+/evidence/
+/reports/
+*.[eE][vV][tT][xX]
+*.[dD][mM][pP]
+*.pcap
+*.pcapng

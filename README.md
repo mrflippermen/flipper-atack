@@ -11,6 +11,22 @@ Material histórico de investigación. Antes de redistribuir, revisar derechos d
 - Reportar problemas de seguridad de forma privada al mantenedor; no adjuntar datos sensibles en issues públicos.
 - No se ha certificado ni validado la seguridad operativa de este proyecto en esta revisión.
 
+## Laboratorio forense local
+
+Reconstruye una cronología con seis eventos ficticios de dos equipos. La
+[práctica guiada](dfir/README.md) incluye las preguntas, la solución y el
+formato de entrada. Solo necesitas Python 3.11 o posterior.
+
+```sh
+python3 -m dfir dfir/examples/aula.xml dfir/examples/control.xml
+python3 -m dfir --json dfir/examples/aula.xml dfir/examples/control.xml
+python3 -m unittest discover -s tests -v
+```
+
+El lector procesa archivos XML locales. No ejecuta los módulos históricos ni
+requiere hardware, permisos de administrador o acceso a la red. Revisa
+[SECURITY.md](SECURITY.md) antes de aportar un ejemplo.
+
 ## Documentación original / Original documentation
 
 # 🎯 AUSTRALIS Red Team Arsenal
@@ -119,7 +135,7 @@ SD Card → badusb → [payload_name].txt
 
 ## 🧪 Forensic Artifacts Generated
 
-Each module creates specific forensic evidence for training:
+Historical training notes. Artifact availability depends on the environment and audit settings. For reproducible exercises, use the [local XML lab](dfir/README.md).
 
 | Artifact Type | Detection Method | Modules |
 |:--------------|:-----------------|:--------|

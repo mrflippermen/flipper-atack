@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Segundo equipo ficticio. Este proveedor no pertenece a la auditoría de Windows. -->
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Aula-Contabilidad"/>
+    <EventID>4688</EventID>
+    <TimeCreated SystemTime="2026-11-10T14:30:02Z"/>
+    <EventRecordID>90</EventRecordID>
+    <Channel>Application</Channel>
+    <Computer>AULA-02.example</Computer>
+  </System>
+</Event>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Datos ficticios. El orden de exportación difiere del cronológico. -->
+<Events xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>5156</EventID>
+      <TimeCreated SystemTime="2026-11-10T14:30:10.0000002Z"/>
+      <EventRecordID>204</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>AULA-01.example</Computer>
+    </System>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>6416</EventID>
+      <TimeCreated SystemTime="2026-11-10T09:30:00-05:00"/>
+      <EventRecordID>201</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>AULA-01.example</Computer>
+    </System>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4688</EventID>
+      <TimeCreated SystemTime="2026-11-10T14:30:05.123456700Z"/>
+      <EventRecordID>202</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>aula-01.example</Computer>
+    </System>
+    <EventData>
+      <Data Name="SubjectUserName">ALUMNO_FICTICIO</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing"/>
+      <EventID>4663</EventID>
+      <TimeCreated SystemTime="2026-11-10T14:30:10.0000001Z"/>
+      <EventRecordID>203</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>AULA-01.example</Computer>
+    </System>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Eventlog"/>
+      <EventID>1102</EventID>
+      <TimeCreated SystemTime="2026-11-10T14:35:00Z"/>
+      <EventRecordID>205</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>AULA-01.example</Computer>
+    </System>
+  </Event>
+</Events>

@@ -1,21 +1,23 @@
-# Security Policy
+# Cómo comunicar un problema de seguridad
 
-## Supported Versions
+Para errores del lector de eventos, indica el commit, la versión de Python y el
+resultado esperado. Incluye únicamente un ejemplo inventado que reproduzca el
+problema. Puedes partir de [los XML del aula](dfir/examples/).
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Si el problema afecta a datos privados o a la seguridad de alguien, usa la
+opción **Report a vulnerability** de la pestaña **Security** si está disponible.
+Si no aparece, solicita al [mantenedor](https://github.com/mrflippermen) un
+canal privado sin describir el hallazgo en público. Evita adjuntar capturas
+reales, registros, credenciales o información de terceros.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Antes de contribuir
 
-## Reporting a Vulnerability
+- Guarda las exportaciones locales en `evidence/` y los informes en `reports/`.
+  Para los ejemplos versionados usa exclusivamente datos ficticios.
+- Revisa los archivos preparados con `git diff --cached --stat`. Las reglas de
+  exclusión solo se aplican a archivos que Git aún no rastrea.
+- Si ya publicaste datos privados, avisa al mantenedor de forma privada. Retirar
+  el archivo de una rama deja accesibles las versiones anteriores en el historial.
 
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Las pruebas de esta rama cubren [el lector de eventos](dfir/). El resto del
+repositorio se conserva como material histórico y queda fuera de esas pruebas.
