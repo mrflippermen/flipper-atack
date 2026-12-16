@@ -11,6 +11,13 @@ Material histórico de investigación. Antes de redistribuir, revisar derechos d
 - Reportar problemas de seguridad de forma privada al mantenedor; no adjuntar datos sensibles en issues públicos.
 - No se ha certificado ni validado la seguridad operativa de este proyecto en esta revisión.
 
+## Flipper Zero · Flippermen DFIR
+
+[La app nativa en C](flipper/README.md) permite recorrer un caso de seis
+eventos con las flechas del Flipper Zero. Pulsa OK para consultar la marca
+de tiempo exacta y localizar el registro en el archivo original. También
+puedes llevar otro caso de hasta 64 eventos en la microSD.
+
 ## Laboratorio forense local
 
 Reconstruye una cronología con seis eventos ficticios de dos equipos. La

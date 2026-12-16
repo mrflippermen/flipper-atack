@@ -19,5 +19,6 @@ reales, registros, credenciales o información de terceros.
 - Si ya publicaste datos privados, avisa al mantenedor de forma privada. Retirar
   el archivo de una rama deja accesibles las versiones anteriores en el historial.
 
-Las pruebas de esta rama cubren [el lector de eventos](dfir/). El resto del
-repositorio se conserva como material histórico y queda fuera de esas pruebas.
+Las pruebas cubren [el lector de eventos](dfir/), la exportación y el modelo
+de [la app para Flipper Zero](flipper/). Los módulos históricos y la interfaz
+física del dispositivo quedan fuera de esas pruebas.

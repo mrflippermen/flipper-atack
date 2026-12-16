@@ -37,3 +37,7 @@ __pycache__/
 *.[dD][mM][pP]
 *.pcap
 *.pcapng
+
+# Compilación de la app y casos locales para la tarjeta
+/flipper/dist/
+*.fdr

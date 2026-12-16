@@ -14,11 +14,11 @@ MAX_FILES = 16
 
 AUDIT = "Microsoft-Windows-Security-Auditing"
 LABELS = {
-    ("Security", AUDIT, 6416): "Dispositivo externo reconocido",
-    ("Security", AUDIT, 4688): "Creación de proceso",
-    ("Security", AUDIT, 4663): "Acceso a objeto",
-    ("Security", AUDIT, 5156): "Conexión permitida",
-    ("Security", "Microsoft-Windows-Eventlog", 1102): "Registro de seguridad borrado",
+    ("Security", AUDIT, 6416): ("D", "Dispositivo externo reconocido"),
+    ("Security", AUDIT, 4688): ("P", "Creación de proceso"),
+    ("Security", AUDIT, 4663): ("A", "Acceso a objeto"),
+    ("Security", AUDIT, 5156): ("C", "Conexión permitida"),
+    ("Security", "Microsoft-Windows-Eventlog", 1102): ("B", "Registro de seguridad borrado"),
 }
 STAMP = re.compile(
     r"([0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2})"
@@ -43,6 +43,7 @@ class Event:
     computer: str
     event_id: int
     record_id: int
+    kind: str
     description: str
     source: int
     position: int
@@ -130,12 +131,14 @@ def project(node: ET.Element, hosts: dict[str, str], source: int, position: int)
     channel = field(system, prefix, "Channel")
     provider = field(system, prefix, "Provider", "Name")
     event_id = number(system, prefix, "EventID", 16)
+    kind, description = LABELS.get((channel, provider, event_id), ("?", "Sin clasificar"))
     return Event(
         utc=utc_time(field(system, prefix, "TimeCreated", "SystemTime")),
         computer=hosts.setdefault(computer, f"PC-{len(hosts) + 1:02d}"),
         event_id=event_id,
         record_id=number(system, prefix, "EventRecordID", 64),
-        description=LABELS.get((channel, provider, event_id), "Sin clasificar"),
+        kind=kind,
+        description=description,
         source=source,
         position=position,
     )

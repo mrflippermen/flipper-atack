@@ -1,0 +1,13 @@
+App(
+    appid="flippermen_dfir",
+    name="Flippermen DFIR",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="flippermen_dfir_app",
+    stack_size=2 * 1024,
+    requires=["gui", "storage"],
+    fap_category="Tools",
+    fap_version="1.0",
+    fap_description="Cronologia forense local para ejercicios con metadatos de eventos",
+    fap_author="Esteban Jimenez",
+    fap_weburl="https://github.com/mrflippermen/flipper-atack",
+)

@@ -66,6 +66,14 @@ La salida omite nombres de equipos, rutas, nombres de proveedores y contenido
 de `EventData` y `UserData`. Las fechas, números de registro y huellas aún
 pueden relacionarse con el original. Mantén los informes reales en privado.
 
+## Llevar el caso al Flipper Zero
+
+La [app de Flipper Zero](../flipper/README.md) ya incluye los seis eventos.
+Para preparar un caso diferente, utiliza `--flipper caso.fdr` con tus XML.
+La exportación de tarjeta conserva el orden de la cronología y omite las
+huellas SHA-256 y los números de registro. Guarda el informe JSON por separado
+si necesitas esos valores.
+
 ## Entradas admitidas
 
 Se leen de 1 a 16 archivos XML locales de hasta 16 MiB cada uno. Cada documento
